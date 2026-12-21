@@ -1,0 +1,7 @@
+BEFORE SUBMISSION TODAY:
+1. Add the 4-6 team member names to report/REPORT.md and PDF.
+2. Run docker compose up -d and verify all 3 CockroachDB nodes.
+3. Run idempotency, Locust and node failure demos; capture screenshots/output.
+4. Fill actual test results in report/REPORT.md and PDF.
+5. Create GitHub repo, push this folder, and add the repo URL to the report.
+6. Submit the GitHub URL and PDF report.
